@@ -1,0 +1,34 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #111; /* Dark navbar */
+  padding: 10px 20px;
+  color: gold;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: gold;
+  margin: 0 15px;
+  font-size: 1.2rem;
+}
+
+.navbar .btn-group {
+  display: flex;
+  gap: 10px;
+}
+
+.navbar button {
+  background-color: transparent;
+  border: 1px solid #00bcd4;
+  color: #00bcd4;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.navbar button:hover {
+  background-color: #00bcd4;
+  color: #fff;
+}
